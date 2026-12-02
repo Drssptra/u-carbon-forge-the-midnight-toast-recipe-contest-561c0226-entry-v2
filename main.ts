@@ -18,7 +18,6 @@ writeFileSync("/output/entry.txt", RECIPE, { encoding: "utf8", mode: 0o644 });
 
 // Pin the permissions explicitly: a restrictive umask must not leave the
 // output unreadable to the grader.
-chmodSync("/output", 0o755);
 chmodSync("/output/entry.txt", 0o644);
 
 console.log(`Wrote /output/entry.txt (${RECIPE.length} characters).`);
